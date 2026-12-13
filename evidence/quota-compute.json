@@ -1,0 +1,339 @@
+{
+  "resource": {
+    "id": "b1gn1famufnjon2jr9l0",
+    "type": "resource-manager.cloud"
+  },
+  "quota_limits": [
+    {
+      "quota_id": "compute.dedicatedHosts.count",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.diskPlacementGroups.count",
+      "limit": 5,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.diskPools.count",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.disks.count",
+      "limit": 32,
+      "usage": 2
+    },
+    {
+      "quota_id": "compute.filesystems.count",
+      "limit": 100,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddDisks.size.ru-central1-a",
+      "limit": 21474836480,
+      "usage": 21474836480
+    },
+    {
+      "quota_id": "compute.hddDisks.size.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddDisks.size.ru-central1-d",
+      "limit": 21474836480,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddDisks.size.ru-central1-e",
+      "limit": 21474836480,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddDisks.size.ru-central1-f",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddFilesystems.size.ru-central1-a",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddFilesystems.size.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddFilesystems.size.ru-central1-d",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddFilesystems.size.ru-central1-e",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hddFilesystems.size.ru-central1-f",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.hostGroups.count",
+      "limit": 6,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.images.count",
+      "limit": 32,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.images.size",
+      "limit": 1099511627776,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceA100Gpus.count",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceCores.count.ru-central1-a",
+      "limit": 2,
+      "usage": 0.8
+    },
+    {
+      "quota_id": "compute.instanceCores.count.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceCores.count.ru-central1-d",
+      "limit": 2,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceCores.count.ru-central1-e",
+      "limit": 2,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceCores.count.ru-central1-f",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceGpus.count",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceGroups.count",
+      "limit": 10,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceHighFreqCores.count.ru-central1-a",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceHighFreqCores.count.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceHighFreqCores.count.ru-central1-d",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceHighFreqCores.count.ru-central1-e",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceHighFreqCores.count.ru-central1-f",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceMemory.size.ru-central1-a",
+      "limit": 17179869184,
+      "usage": 2147483648
+    },
+    {
+      "quota_id": "compute.instanceMemory.size.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceMemory.size.ru-central1-d",
+      "limit": 17179869184,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceMemory.size.ru-central1-e",
+      "limit": 17179869184,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceMemory.size.ru-central1-f",
+      "limit": 17179869184,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceT4Gpus.count",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceT4Gpus.count.ru-central1-d",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceT4IGpus.count",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instanceV3IGpus.count",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.instances.count",
+      "limit": 12,
+      "usage": 3
+    },
+    {
+      "quota_id": "compute.placementGroups.count",
+      "limit": 2,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.reservedInstancePools.count",
+      "limit": 1,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.snapshotSchedules.count",
+      "limit": 32,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.snapshots.count",
+      "limit": 32,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.snapshots.size",
+      "limit": 429496729600,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdDisks.size.ru-central1-a",
+      "limit": 10737418240,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdDisks.size.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdDisks.size.ru-central1-d",
+      "limit": 10737418240,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdDisks.size.ru-central1-e",
+      "limit": 10737418240,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdDisks.size.ru-central1-f",
+      "limit": 10737418240,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdFilesystems.size.ru-central1-a",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdFilesystems.size.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdFilesystems.size.ru-central1-d",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdFilesystems.size.ru-central1-e",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdFilesystems.size.ru-central1-f",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdIOM3Disks.size.ru-central1-a",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdIOM3Disks.size.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdIOM3Disks.size.ru-central1-d",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdIOM3Disks.size.ru-central1-e",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdIOM3Disks.size.ru-central1-f",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdNonReplicatedDisks.size.ru-central1-a",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdNonReplicatedDisks.size.ru-central1-b",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdNonReplicatedDisks.size.ru-central1-d",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdNonReplicatedDisks.size.ru-central1-e",
+      "limit": 0,
+      "usage": 0
+    },
+    {
+      "quota_id": "compute.ssdNonReplicatedDisks.size.ru-central1-f",
+      "limit": 0,
+      "usage": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T20:25:24.807293+00:00"
+}

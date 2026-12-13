@@ -1,0 +1,57 @@
+{
+  "recorded_at": "2026-12-13T20:44:02.058694+00:00",
+  "data": {
+    "id": "enpvgbtlii2g6q59naq2",
+    "folder_id": "b1glljk1tgnpruu1j9s5",
+    "created_at": "2026-12-13T20:16:31Z",
+    "name": "ipr-hw4-yuliy-alb-sg",
+    "network_id": "enph08gv627md5emptl9",
+    "status": "ACTIVE",
+    "rules": [
+      {
+        "id": "enp1ot6vffrfsag9j4bo",
+        "direction": "EGRESS",
+        "protocol_name": "ANY",
+        "protocol_number": "-1",
+        "cidr_blocks": {
+          "v4_cidr_blocks": [
+            "0.0.0.0/0"
+          ]
+        }
+      },
+      {
+        "id": "enpklntpqv45k0pr3tbm",
+        "direction": "INGRESS",
+        "protocol_name": "ANY",
+        "protocol_number": "-1",
+        "predefined_target": "self_security_group"
+      },
+      {
+        "id": "enp3pj98u4cjbv7vk1gl",
+        "direction": "INGRESS",
+        "ports": {
+          "from_port": "80",
+          "to_port": "80"
+        },
+        "protocol_name": "TCP",
+        "protocol_number": "6",
+        "cidr_blocks": {
+          "v4_cidr_blocks": [
+            "0.0.0.0/0"
+          ]
+        }
+      },
+      {
+        "id": "enpcurlscj29f3p421fp",
+        "direction": "INGRESS",
+        "ports": {
+          "from_port": "30080",
+          "to_port": "30080"
+        },
+        "protocol_name": "TCP",
+        "protocol_number": "6",
+        "predefined_target": "loadbalancer_healthchecks"
+      }
+    ]
+  }
+}

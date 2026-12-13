@@ -1,0 +1,208 @@
+{
+  "outputs": {
+    "balancer_id": "ds75rbv21rlnt39thsjc",
+    "balancer_ip": "51.250.84.108",
+    "bastion_ip": "46.21.245.140",
+    "network_id": "enph08gv627md5emptl9",
+    "private_subnet": {
+      "cidr": "10.244.0.0/24",
+      "id": "e9bmqvtq44akvhodv0a7"
+    },
+    "web_instances": [
+      {
+        "id": "fhme1od6kfo275lhbvap",
+        "name": "ipr-hw4-yuliy-web-1",
+        "private_ip": "10.244.0.13",
+        "public_ip": ""
+      },
+      {
+        "id": "fhm093c2gvi6k0u0l7kv",
+        "name": "ipr-hw4-yuliy-web-2",
+        "private_ip": "10.244.0.28",
+        "public_ip": ""
+      }
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-13T20:38:43.364120+00:00",
+      "step": "private_backends",
+      "instances": [
+        {
+          "id": "fhme1od6kfo275lhbvap",
+          "name": "ipr-hw4-yuliy-web-1",
+          "private_ip": "10.244.0.13",
+          "public_ip": ""
+        },
+        {
+          "id": "fhm093c2gvi6k0u0l7kv",
+          "name": "ipr-hw4-yuliy-web-2",
+          "private_ip": "10.244.0.28",
+          "public_ip": ""
+        }
+      ],
+      "source": "ipr-hw4-yuliy-bastion"
+    },
+    {
+      "time": "2026-12-13T20:38:44.991848+00:00",
+      "step": "vm_ssh",
+      "host": "ipr-hw4-yuliy-web-1",
+      "command": "hostname; ip -brief address; systemctl is-active hw4-web hw4-proxy",
+      "output": "ipr-hw4-yuliy-web-1\nlo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             UP             10.244.0.13/24 metric 100 fe80::d20d:e0ff:fee1:a6a3/64 \nactive\nactive"
+    },
+    {
+      "time": "2026-12-13T20:38:46.662078+00:00",
+      "step": "vm_ssh",
+      "host": "ipr-hw4-yuliy-web-2",
+      "command": "hostname; ip -brief address; systemctl is-active hw4-web hw4-proxy",
+      "output": "ipr-hw4-yuliy-web-2\nlo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             UP             10.244.0.28/24 metric 100 fe80::d20d:48ff:fed8:287e/64 \nactive\nactive"
+    },
+    {
+      "time": "2026-12-13T20:38:46.704825+00:00",
+      "step": "balanced_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-1",
+        "hostname": "ipr-hw4-yuliy-web-1"
+      }
+    },
+    {
+      "time": "2026-12-13T20:38:48.712459+00:00",
+      "step": "balanced_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:38:51.716100+00:00",
+      "step": "direct_access_blocked",
+      "target": "10.244.0.13:8080",
+      "error": "Connection timed out",
+      "source": "ipr-hw4-yuliy-bastion"
+    },
+    {
+      "time": "2026-12-13T20:38:54.719756+00:00",
+      "step": "direct_access_blocked",
+      "target": "10.244.0.28:8080",
+      "error": "Connection timed out",
+      "source": "ipr-hw4-yuliy-bastion"
+    },
+    {
+      "time": "2026-12-13T20:38:55.054976+00:00",
+      "step": "service_stopped",
+      "host": "ipr-hw4-yuliy-web-1"
+    },
+    {
+      "time": "2026-12-13T20:39:07.060964+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.064938+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.069492+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.073919+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.077983+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.081934+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.085439+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.089236+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.093627+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.097402+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.101497+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.105563+00:00",
+      "step": "failover_request",
+      "response": {
+        "message": "Hello from ipr-hw4-yuliy-web-2",
+        "hostname": "ipr-hw4-yuliy-web-2"
+      }
+    },
+    {
+      "time": "2026-12-13T20:39:07.106092+00:00",
+      "step": "failover_passed",
+      "hostname": "ipr-hw4-yuliy-web-2",
+      "requests": 12
+    },
+    {
+      "time": "2026-12-13T20:39:07.638094+00:00",
+      "step": "service_restored",
+      "exit_code": 0
+    },
+    {
+      "time": "2026-12-13T20:39:07.638596+00:00",
+      "step": "SUCCESS",
+      "level": 8
+    }
+  ]
+}

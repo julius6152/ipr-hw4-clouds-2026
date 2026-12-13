@@ -1,0 +1,34 @@
+{
+  "recorded_at": "2026-12-13T20:44:02.848130+00:00",
+  "data": {
+    "id": "fhm093c2gvi6k0u0l7kv",
+    "folder_id": "b1glljk1tgnpruu1j9s5",
+    "name": "ipr-hw4-yuliy-web-2",
+    "zone_id": "ru-central1-a",
+    "resources": {
+      "memory": "1073741824",
+      "cores": "2",
+      "core_fraction": "20"
+    },
+    "status": "RUNNING",
+    "boot_disk": {
+      "mode": "READ_WRITE",
+      "device_name": "fhmvlu8orqap47s456bs",
+      "auto_delete": true,
+      "disk_id": "fhmvlu8orqap47s456bs"
+    },
+    "network_interfaces": [
+      {
+        "index": "0",
+        "mac_address": "d0:0d:48:d8:28:7e",
+        "subnet_id": "e9bmqvtq44akvhodv0a7",
+        "primary_v4_address": {
+          "address": "10.244.0.28"
+        },
+        "security_group_ids": [
+          "enpanaqk0q1m7t9n7r53"
+        ]
+      }
+    ]
+  }
+}

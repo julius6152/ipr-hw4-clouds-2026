@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-12-13T20:44:01.930359+00:00",
+  "data": {
+    "id": "e9bmqvtq44akvhodv0a7",
+    "folder_id": "b1glljk1tgnpruu1j9s5",
+    "created_at": "2026-12-13T20:16:32Z",
+    "name": "ipr-hw4-yuliy-private",
+    "network_id": "enph08gv627md5emptl9",
+    "zone_id": "ru-central1-a",
+    "v4_cidr_blocks": [
+      "10.244.0.0/24"
+    ],
+    "route_table_id": "enp9hgcg1n9vg6jjf3jk"
+  }
+}

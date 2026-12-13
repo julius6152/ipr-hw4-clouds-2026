@@ -1,0 +1,48 @@
+{
+  "recorded_at": "2026-12-13T20:44:01.929766+00:00",
+  "data": {
+    "id": "enpanaqk0q1m7t9n7r53",
+    "folder_id": "b1glljk1tgnpruu1j9s5",
+    "created_at": "2026-12-13T20:16:32Z",
+    "name": "ipr-hw4-yuliy-web-sg",
+    "network_id": "enph08gv627md5emptl9",
+    "status": "ACTIVE",
+    "rules": [
+      {
+        "id": "enp5rijv9ipjrm8q4h46",
+        "direction": "EGRESS",
+        "protocol_name": "ANY",
+        "protocol_number": "-1",
+        "cidr_blocks": {
+          "v4_cidr_blocks": [
+            "0.0.0.0/0"
+          ]
+        }
+      },
+      {
+        "id": "enp2kv9bpre47fbbhus4",
+        "description": "HTTP только от балансировщика",
+        "direction": "INGRESS",
+        "ports": {
+          "from_port": "8080",
+          "to_port": "8080"
+        },
+        "protocol_name": "TCP",
+        "protocol_number": "6",
+        "security_group_id": "enpvgbtlii2g6q59naq2"
+      },
+      {
+        "id": "enpqhousv2ktfgubb6m2",
+        "description": "Администрирование через bastion",
+        "direction": "INGRESS",
+        "ports": {
+          "from_port": "22",
+          "to_port": "22"
+        },
+        "protocol_name": "TCP",
+        "protocol_number": "6",
+        "security_group_id": "enpj3b14oo52t6tj0cj4"
+      }
+    ]
+  }
+}
